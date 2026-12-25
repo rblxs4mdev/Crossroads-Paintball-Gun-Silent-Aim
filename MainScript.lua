@@ -1,3 +1,4 @@
+local replicatedStorage = game:GetService("ReplicatedStorage")
 local playersService = game:GetService("Players")
 local runService = game:GetService("RunService")
 local lplr = playersService.LocalPlayer
